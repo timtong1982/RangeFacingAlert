@@ -1,3 +1,9 @@
+> **Moved:** This addon now lives in the monorepo
+> [SkyesWoWAddons](https://github.com/timtong1982/SkyesWoWAddons)
+> ("Skye's WoW Addons"), with English as the base language and Chinese
+> support in the `SkyesWoWAddons_zhCN` language-pack addon.
+> This repository is kept for history and will not be updated.
+
 # Range & Facing Alert
 
 <img src="icon.svg" width="128" alt="Range & Facing Alert icon">
